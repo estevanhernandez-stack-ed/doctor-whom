@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Who: The Beat That Shook The Void — Writer's Studio</title>
+  <meta name="description" content="Production dashboard for Doctor Who: The Beat That Shook The Void — a 60-minute special episode.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="starfield"></div>
+
+<div id="app">
+
+  <!-- ══ HEADER ══ -->
+  <header>
+    <div class="time-rotor">
+      <span class="rotor-pip"></span>
+      <span class="rotor-pip"></span>
+      <span class="rotor-pip"></span>
+      <span class="rotor-pip"></span>
+      <span class="rotor-pip"></span>
+    </div>
+    <br>
+    <div class="header-badge">Doctor Who · 60-Minute Special · Writer's Studio</div>
+    <h1><span class="who">Doctor Who:</span><br>The Beat That Shook The Void</h1>
+    <p class="subtitle">Tenth Doctor · Rose Tyler · Liverpool 1958 · Hamburg 1960</p>
+  </header>
+
+  <!-- ══ NAV ══ -->
+  <nav id="main-nav">
+    <button class="active" data-section="overview">Overview</button>
+    <button data-section="beat-tracker">Beat Tracker</button>
+    <button data-section="characters">Characters</button>
+    <button data-section="scenes">All Scenes</button>
+    <button data-section="notes">Writer's Pad</button>
+    <button data-section="production">Production</button>
+  </nav>
+
+  <!-- ══════════════════════════════════════
+       SECTION: OVERVIEW
+  ══════════════════════════════════════════ -->
+  <section id="overview" class="section active">
+
+    <!-- Stats row -->
+    <div class="stats-row">
+      <div class="glass-card">
+        <div class="card-label">Format</div>
+        <div class="card-value blue" style="font-size:22px;">60-Min Special</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Total Scenes</div>
+        <div class="card-value gold">10</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Draft Status</div>
+        <div class="card-value" style="font-size:20px;">Draft 01</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Principal Cast</div>
+        <div class="card-value" style="font-size:20px;">8 Characters</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Locations</div>
+        <div class="card-value" style="font-size:20px;">Liverpool · Hamburg</div>
+      </div>
+    </div>
+
+    <!-- Quick beat tracker preview -->
+    <div class="section-heading">Story at a Glance</div>
+    <div class="tracker-wrap" style="margin-bottom:32px;">
+      <div class="tracker-title">60-Minute Story Structure</div>
+      <div id="timeline-preview" style="width:100%;height:32px;border-radius:8px;overflow:hidden;display:flex;margin-bottom:8px;">
+        <div style="width:25%;background:#0d52bf33;border-left:2px solid #0d52bf;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:0.1em;color:#0d52bfcc;">ACT I</div>
+        <div style="width:30%;background:#5c189e33;border-left:2px solid #5c189e;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:0.1em;color:#5c189ecc;">ACT II</div>
+        <div style="width:40%;background:#8b1a1a33;border-left:2px solid #8b1a1a;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:0.1em;color:#8b1a1acc;">ACT III</div>
+        <div style="width:5%;background:#8b5e0033;border-left:2px solid #8b5e00;display:flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:0.05em;color:#8b5e00cc;">IV</div>
+      </div>
+      <div class="time-labels">
+        <span>0:00</span><span>15:00</span><span>33:00</span><span>57:00</span><span>60:00</span>
+      </div>
+    </div>
+
+    <!-- The logline -->
+    <div class="section-heading">The Story</div>
+    <div class="glass-card" style="margin-bottom:32px;">
+      <div class="card-label">Logline</div>
+      <p style="font-size:16px;line-height:1.8;color:var(--text-primary);font-style:italic;margin-top:8px;">
+        When the Daleks attempt to drain the creative soul of the human race at its source — the teenage Beatles, playing Hamburg basements for beer and pills — the Tenth Doctor and Rose Tyler must race across 1958 Liverpool and 1960 Hamburg to ensure the most important music in history gets heard, even if it can't last forever.
+      </p>
+    </div>
+
+    <!-- Themes -->
+    <div class="section-heading">Core Themes</div>
+    <div class="stats-row" style="margin-bottom:32px;">
+      <div class="glass-card">
+        <div class="card-label">Theme I</div>
+        <div style="font-size:15px;font-weight:600;color:var(--accent-gold);margin-bottom:6px;">Art Against Authoritarianism</div>
+        <div style="font-size:13px;color:var(--text-secondary);line-height:1.6;">The Daleks don't hate music because it's noise. They hate it because chaos is un-exterminate-able.</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Theme II</div>
+        <div style="font-size:15px;font-weight:600;color:var(--accent-gold);margin-bottom:6px;">The Tragedy of Fixed Points</div>
+        <div style="font-size:13px;color:var(--text-secondary);line-height:1.6;">The Doctor can save the music but not the men who made it. Some wounds are load-bearing.</div>
+      </div>
+      <div class="glass-card">
+        <div class="card-label">Theme III</div>
+        <div style="font-size:15px;font-weight:600;color:var(--accent-gold);margin-bottom:6px;">Art as Coping Mechanism</div>
+        <div style="font-size:13px;color:var(--text-secondary);line-height:1.6;">"You call it art. I call it a coping mechanism." — The Doctor, Reeperbahn Backstage.</div>
+      </div>
+    </div>
+
+    <!-- Quick files reference -->
+    <div class="section-heading">Project Files</div>
+    <div class="glass-card">
+      <div style="display:grid;gap:10px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(26,112,208,0.1);">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--text-primary);">📄 Treatment</div>
+            <div style="font-size:11px;color:var(--text-muted);">00_TREATMENT/TREATMENT_The_Beat_That_Shook_The_Void.md</div>
+          </div>
+          <span style="font-size:11px;color:#2aaa5a;background:rgba(42,170,90,0.1);border:1px solid rgba(42,170,90,0.3);border-radius:100px;padding:2px 10px;">Complete</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(26,112,208,0.1);">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--text-primary);">📄 Beat Sheet (60 min)</div>
+            <div style="font-size:11px;color:var(--text-muted);">00_TREATMENT/BEAT_SHEET_60min.md</div>
+          </div>
+          <span style="font-size:11px;color:#2aaa5a;background:rgba(42,170,90,0.1);border:1px solid rgba(42,170,90,0.3);border-radius:100px;padding:2px 10px;">Complete</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(26,112,208,0.1);">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--text-primary);">🎬 Script Draft 01 (.fountain)</div>
+            <div style="font-size:11px;color:var(--text-muted);">01_SCRIPTS/drafts/The_Beat_That_Shook_The_Void_DRAFT_01.fountain</div>
+          </div>
+          <span style="font-size:11px;color:#2aaa5a;background:rgba(42,170,90,0.1);border:1px solid rgba(42,170,90,0.3);border-radius:100px;padding:2px 10px;">Complete</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(26,112,208,0.1);">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--text-primary);">👥 Character Bibles</div>
+            <div style="font-size:11px;color:var(--text-muted);">04_CHARACTERS/CHARACTER_BIBLES.md</div>
+          </div>
+          <span style="font-size:11px;color:#2aaa5a;background:rgba(42,170,90,0.1);border:1px solid rgba(42,170,90,0.3);border-radius:100px;padding:2px 10px;">Complete</span>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 0;">
+          <div>
+            <div style="font-size:13px;font-weight:600;color:var(--text-primary);">📖 Short Story Draft</div>
+            <div style="font-size:11px;color:var(--text-muted);">02_SHORT_STORIES/drafts/The_Beat_That_Shook_The_Void_STORY.md</div>
+          </div>
+          <span style="font-size:11px;color:var(--accent-amber);background:rgba(212,120,10,0.1);border:1px solid rgba(212,120,10,0.3);border-radius:100px;padding:2px 10px;">Ch. 0-1 Complete</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION: BEAT TRACKER
+  ══════════════════════════════════════════ -->
+  <section id="beat-tracker" class="section">
+    <div class="section-heading">Beat Tracker — <span>60-Minute Structure</span></div>
+    <p style="font-size:13px;color:var(--text-secondary);margin-bottom:20px;">Click any segment to see scene details.</p>
+
+    <div class="tracker-wrap">
+      <div class="tracker-title">Timeline · Click a Scene Block</div>
+      <div id="timeline"></div>
+      <div class="time-labels">
+        <span>0:00</span>
+        <span>10:00</span>
+        <span>20:00</span>
+        <span>30:00</span>
+        <span>40:00</span>
+        <span>50:00</span>
+        <span>60:00</span>
+      </div>
+      <div id="scene-detail">
+        <div style="color:var(--text-muted);font-style:italic;text-align:center;padding:20px 0;">
+          Click a scene block above to view details
+        </div>
+      </div>
+      <div class="act-legend">
+        <div class="legend-item"><div class="legend-swatch" style="background:#0d52bf"></div> ACT I · The Disruption (0–15 min)</div>
+        <div class="legend-item"><div class="legend-swatch" style="background:#5c189e"></div> ACT II · The Investigation (15–33 min)</div>
+        <div class="legend-item"><div class="legend-swatch" style="background:#8b1a1a"></div> ACT III · The Confrontation (33–57 min)</div>
+        <div class="legend-item"><div class="legend-swatch" style="background:#8b5e00"></div> ACT IV · The Legacy (57–60 min)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION: CHARACTERS
+  ══════════════════════════════════════════ -->
+  <section id="characters" class="section">
+    <div class="section-heading">Character Gallery — <span>8 Principal Characters</span></div>
+    <p style="font-size:13px;color:var(--text-secondary);margin-bottom:24px;">
+      Full bibles in <code style="color:var(--tardis-bright)">04_CHARACTERS/CHARACTER_BIBLES.md</code>
+    </p>
+    <div id="character-grid" class="character-grid"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION: ALL SCENES
+  ══════════════════════════════════════════ -->
+  <section id="scenes" class="section">
+    <div class="section-heading">All Scenes — <span>Complete Breakdown</span></div>
+    <p style="font-size:13px;color:var(--text-secondary);margin-bottom:24px;">
+      ★ marks the new Infiltration scene added to reach 60-minute runtime.
+    </p>
+    <div id="scene-list" class="scene-list"></div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION: WRITER'S PAD
+  ══════════════════════════════════════════ -->
+  <section id="notes" class="section">
+    <div class="section-heading">Writer's Pad — <span>Auto-saves to browser</span></div>
+    <div class="notes-wrap">
+
+      <div class="notes-pad">
+        <h3>Scratch Pad</h3>
+        <textarea id="scratch-pad"></textarea>
+        <div class="notes-actions">
+          <button class="btn btn-ghost" id="clear-notes">Clear</button>
+        </div>
+      </div>
+
+      <div class="notes-pad">
+        <h3>Ideas Bin</h3>
+        <p style="font-size:12px;color:var(--text-muted);margin-bottom:12px;">
+          Quick ideas, lines, images. One per entry.
+        </p>
+        <div style="display:flex;gap:8px;margin-bottom:12px;">
+          <input
+            id="idea-input"
+            type="text"
+            placeholder="A new idea..."
+            style="flex:1;background:rgba(2,8,16,0.6);border:1px solid rgba(26,112,208,0.2);border-radius:8px;padding:9px 12px;color:var(--text-primary);font-size:13px;outline:none;"
+          />
+          <button class="btn btn-primary" id="add-idea-btn">Add</button>
+        </div>
+        <ul id="ideas-list" class="ideas-list"></ul>
+
+        <div style="margin-top:24px;padding-top:16px;border-top:1px solid rgba(26,112,208,0.1);">
+          <div style="font-size:11px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px;">
+            Draft 02 Checklist
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;color:var(--text-secondary);">
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Expand Pete Best frozen state — add close-up beat
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Add transition Scene 4 → Infiltration
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Review John's voice in Scene 2 — should be drier
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Add one George Harrison line in the Climax
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              George/Paul reaction beat after Ringo naming
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Confirm music track for Scene 7 (licensing vs. original)
+            </label>
+            <label style="display:flex;gap:8px;align-items:flex-start;cursor:pointer;">
+              <input type="checkbox" style="margin-top:2px;accent-color:var(--tardis-bright);">
+              Cold Open: consider extending to 2:00 for network needs
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SECTION: PRODUCTION
+  ══════════════════════════════════════════ -->
+  <section id="production" class="section">
+    <div class="section-heading">Production Status</div>
+
+    <div class="status-grid" style="margin-bottom:32px;">
+      <div class="status-item">
+        <label>Treatment</label>
+        <div class="progress-bar"><div class="progress-fill green" data-width="100" style="width:0%"></div></div>
+        <div class="progress-text">100% — Complete</div>
+      </div>
+      <div class="status-item">
+        <label>Beat Sheet (60 min)</label>
+        <div class="progress-bar"><div class="progress-fill green" data-width="100" style="width:0%"></div></div>
+        <div class="progress-text">100% — Complete</div>
+      </div>
+      <div class="status-item">
+        <label>Script Draft 01</label>
+        <div class="progress-bar"><div class="progress-fill green" data-width="100" style="width:0%"></div></div>
+        <div class="progress-text">100% — Final recovery and audit complete</div>
+      </div>
+      <div class="status-item">
+        <label>Character Bibles</label>
+        <div class="progress-bar"><div class="progress-fill green" data-width="100" style="width:0%"></div></div>
+        <div class="progress-text">100% — 8 characters complete</div>
+      </div>
+      <div class="status-item">
+        <label>Short Story / Prose</label>
+        <div class="progress-bar"><div class="progress-fill gold" data-width="20" style="width:0%"></div></div>
+        <div class="progress-text">20% — Chapters 0-1 Draft Complete</div>
+      </div>
+      <div class="status-item">
+        <label>Script Draft 02</label>
+        <div class="progress-bar"><div class="progress-fill" data-width="0" style="width:0%"></div></div>
+        <div class="progress-text">0% — Not started</div>
+      </div>
+    </div>
+
+    <div class="section-heading">Pacing Notes</div>
+    <div class="glass-card" style="margin-bottom:24px;">
+      <div style="display:grid;gap:16px;">
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--accent-gold);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:4px;">The Tennant Factor</div>
+          <div style="font-size:13px;color:var(--text-secondary);line-height:1.65;">David Tennant speaks at approximately 160 words per minute during technobabble. Acts I and II move faster than they look on the page. Do not cut dialogue to compensate — it moves itself.</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--accent-gold);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:4px;">The Prestige Scene</div>
+          <div style="font-size:13px;color:var(--text-secondary);line-height:1.65;">The Reeperbahn Backstage (Scene 4) is the slowest scene by design. If the director rushes it, the whole story collapses. It earns the climax. Shoot it like a stage play.</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--accent-gold);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:4px;">The Musical Weapon</div>
+          <div style="font-size:13px;color:var(--text-secondary);line-height:1.65;">The climax (Scene 7) depends on song length. A 2:30 track puts the final beat at ~56:30. Build the action choreography around the music, not vice versa.</div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--accent-gold);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:4px;">The Infiltration (★ New Scene)</div>
+          <div style="font-size:13px;color:var(--text-secondary);line-height:1.65;">Adds 5 minutes and serves as the structural bridge between the philosophical weight of the Reeperbahn and the farce-energy of the Depot. Must feel like a heist, not a corridor walk.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-heading">Music Notes</div>
+    <div class="glass-card">
+      <div style="font-size:13px;color:var(--text-secondary);line-height:1.8;">
+        <p style="margin-bottom:12px;">The Scene 7 musical performance should be an original composition — an early-60s rock-and-roll track, raw and electric, approximately <strong style="color:var(--text-primary);">2:30–3:00 minutes</strong>. It should sound like something that could plausibly exist in 1960 Hamburg: not Beatles-pastiche, but their actual earliest style — Jerry Lee Lewis, Chuck Berry, Eddie Cochran run through a damp Hamburg club PA.</p>
+        <p style="margin-bottom:12px;"><strong style="color:var(--accent-gold);">If licensed music is possible:</strong> "Roll Over Beethoven" or "Johnny B. Goode" — period-appropriate and thematically resonant.</p>
+        <p><strong style="color:var(--accent-gold);">Score concept:</strong> 3/4 against 4/4 throughout — waltz against rock — to musically represent the Dalek "order" trying to suppress the human "swing."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ QUOTE FOOTER ══ -->
+  <div class="quote-footer">
+    <blockquote id="footer-quote"></blockquote>
+    <cite id="footer-author"></cite>
+  </div>
+
+</div><!-- /#app -->
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+# === Secrets / credentials ===
+.env
+**/.env
+*.env
+.mcp.json
+.claude/settings.local.json
+
+# === Generated audio (regenerable from chapter text via generate_audio.py) ===
+*.mp3
+**/audio-elevenlabs/
+
+# === Local tool caches / machine config ===
+.qodo/
+
+# === Temp / scratch artifacts ===
+tmp/
+tmp_brain_ids.csv
+*.tmp
+
+# === Python ===
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# === Node ===
+node_modules/
+
+# === OS cruft ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Logs ===
+*.log

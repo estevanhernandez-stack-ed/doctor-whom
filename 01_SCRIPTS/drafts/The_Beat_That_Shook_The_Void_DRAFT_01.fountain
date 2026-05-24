@@ -1,0 +1,1569 @@
+Title: The Beat That Shook The Void
+Credit: Written by
+Author: 
+Draft date: Draft 01 — March 2026
+Source: Doctor Who — An original Special
+Contact: 
+Notes: Tenth Doctor / Rose Tyler — 60-Minute Special
+
+===
+
+/*
+=============================================================
+DOCTOR WHO: THE BEAT THAT SHOOK THE VOID
+Draft 01
+=============================================================
+
+FOUNTAIN FORMAT GUIDE (quick reference):
+  Scene heading:   INT./EXT. LOCATION - TIME
+  Action:          Plain text paragraph
+  Character:       CHARACTER NAME (centered via Fountain)
+  Dialogue:        Text after character name
+  Parenthetical:   (in parentheses)
+  Transition:      FADE TO: / CUT TO: / SMASH CUT TO:
+  Note:            [[ double brackets ]]
+  Page break:      ===
+
+Install "Fountain" or "Better Fountain" in VS Code for
+syntax highlighting and PDF export.
+=============================================================
+*/
+
+
+FADE IN:
+
+
+/*-------------------------------------------------------------
+SCENE 0 — THE CASBAH DECORATION ★ COLD OPEN
+Liverpool, England — Late 1958
+TARGET RUNTIME: 0:00 - 3:30
+-------------------------------------------------------------*/
+
+INT. CASBAH CELLAR — NIGHT
+
+A damp, low-ceilinged coal cellar. The smell of wet brick and cheap gloss paint. Bare lightbulbs swing from frayed wires.
+
+JOHN LENNON (17) is hunched over a wall, tongue poking out the side of his mouth as he paints a large, spindly SPIDER. He’s wearing a leather jacket that’s seen better days and thick, horn-rimmed glasses he’d never wear on stage.
+
+PAUL McCARTNEY (16) is balanced precarious on a step-ladder, reaching for the ceiling. He’s painting a RAINBOW—thick, vibrant arcs of color.
+
+JOHN
+(Without looking up)
+It’s a bit bright, isn’t it, Macca? Looks like a bloody nursery school. 
+
+PAUL
+It’s optimistic, John! This is a club, not a tomb. People want to feel things when they’re down here. 
+
+JOHN
+I want them to feel like they’ve escaped the world. Not like they’ve been trapped in a technicolor nightmare. 
+
+GEORGE HARRISON (15) is sitting on a crate, strumming an acoustic guitar without strings—just working the chord shapes in the dim light.
+
+GEORGE
+I like it. Makes the shadows look... interesting.
+
+Suddenly: The VWOORP-VWOORP of the TARDIS engines echoes through the small space. It’s muffled, coming from behind a stack of empty crates in the corner.
+
+The boys freeze. The crates rattle. Dust falls from the ceiling.
+
+A door CREAKS open. THE DOCTOR (Ten) steps out, holding a paintbrush in one hand and a half-eaten Jaffa Cake in the other. He’s wearing a brown pinstripe suit, his tie loosened.
+
+THE DOCTOR
+(Muffled through the cake)
+Oh! Right! Not the Taj Mahal. Definitely not the Taj Mahal. Too much damp. Too much... Liverpool.
+
+He looks up at the ceiling. At Paul’s rainbow.
+
+THE DOCTOR (CONT'D)
+(To Paul)
+A bit more violet in the third arc, I think. Resonance, you see. If you don't get the violet right, the whole spectrum feels... lonely.
+
+PAUL
+(Stunned, still on the ladder)
+Who the hell are you? Mo’s decorator?
+
+THE DOCTOR
+(Grinning)
+Traveler. Decorator. Part-time enthusiast of things that go "boom" in the night. 
+
+He lunges forward, his hand catching the ladder to steady it. He taps the ceiling with his free hand. For a split second, the rainbow GLOWS—a faint, Artron-gold shimmer that settles into the paint.
+
+THE DOCTOR (CONT'D)
+There. That’ll hold the light. Even when the bulbs go out. 
+
+(He looks at John’s spider.)
+
+THE DOCTOR (CONT'D)
+Bit leggy, John. But the intention is there. 
+
+JOHN
+(Narrowing his eyes)
+You’re a weird one, aren’t you? What’s that blue box? Specialized plumbing?
+
+THE DOCTOR
+(Already heading back to the TARDIS)
+Something like that! Keeps the universe from leaking. 
+
+(He stops. Listens to George’s ghost-strumming.)
+
+THE DOCTOR (CONT'D)
+Keep practicing that G-sharp, George. You’re going to need it. For a bus. 
+
+He vanishes back inside. The door slams. The VWOORP fades.
+
+A long beat.
+
+JOHN
+(To the wall)
+I told you we needed a better lock on the back door, Mona!
+
+PAUL
+(Touching the ceiling)
+Look at the paint, John... it’s... it’s not dripping. It’s perfect.
+
+JOHN
+It’s Liverpool, Macca. Nothing’s perfect. 
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 1 — THE BUS AUDITION
+Liverpool, England — Minutes Later (Doctor's Perspective)
+TARGET RUNTIME: 3:30 - 8:30
+-------------------------------------------------------------*/
+
+EXT. LIVERPOOL — NIGHT
+
+A rainy, bleak night. The streetlights are sickly yellow. A green double-decker bus trundles through the fog like a ghost ship. The city is wet and grey and indifferent.
+
+INT. BUS (TOP DECK) — CONTINUOUS
+
+JOHN LENNON (17), PAUL McCARTNEY (15), and GEORGE HARRISON (14) are huddled at the back. GEORGE's fingers are red and raw from the cold. He holds his guitar case across his knees like a shield.
+
+GEORGE
+I've got the riff, John. I swear. It's just... it's cold.
+
+JOHN
+If you can't hit it in the cold, Georgie, you won't hit it at the Empire. Cold's just an excuse for lack of practice. Now do it again. From the top.
+
+PAUL
+(Gently)
+Leave him be, John. Go on, George. "Raunchy." From the top.
+
+George positions his stiff fingers. The G-sharp. His pick moves—
+
+THE TARDIS MATERIALIZES.
+
+The grinding groan of the time engines shakes the bus like a physical blow. The TARDIS appears directly in the aisle, forcing the seats to creak and buckle around it. The windows rattle.
+
+The door flies open. THE DOCTOR (Ten — David Tennant) and ROSE TYLER tumble out, covered in what appears to be metallic soot. The Doctor lunges forward immediately, his hand catching George's wrist.
+
+George yelps.
+
+THE DOCTOR
+(Screaming)
+DO NOT STRIKE THAT CHORD!
+
+THE DOCTOR (CONT'D)
+(Fast, frantic, barely pausing for breath)
+George Harrison. Born February 1943. Currently fourteen and a half. Lovely tie — is that silk? Doesn't matter! If you hit that G-sharp right now, the frequency aligns with a sub-spatial compression mine currently ticking away under the driver's seat. It will resonate, amplify, and reduce this entire bus to a very small pile of extremely confused atoms.
+
+ROSE
+(Looking out the window)
+Doctor — the street! Look at the coppers!
+
+Outside, three POLICEMEN have stopped in the middle of the road. Their heads tilt in unison — a mechanical, birdlike snap. Their eyes glow with cold, rhythmic blue light.
+
+THE DOCTOR
+(Peering out, his voice dropping cold)
+Oh, they've done it. They've gone and done it. The Daleks have hijacked the local Authority. The Grown-ups. The "No-Fun" Brigade.
+
+He turns back to the boys.
+
+THE DOCTOR (CONT'D)
+They've turned the entire Liverpool Police Force into a giant antenna. Rose — grab the kid with the guitar!
+
+JOHN
+(Standing up, hands in pockets)
+You're a bit loud for the 86 to Penny Lane, aren't you? Is this a gag? One of those "Candid Camera" things? Because if it is, your costumes are rubbish.
+
+THE DOCTOR
+John Lennon! Of course you'd think it's a show. It's not a show, John! It's the end of the song! Everyone in the Box! NOW!
+
+The blue-eyed policemen begin to move toward the bus. Three of them. Steady, mechanical, precise in the sick-yellow light.
+
+The Doctor pulls out his SONIC SCREWDRIVER. Aims it at the floorboards — toward the mine ticking under the driver's seat four feet below them.
+
+THE DOCTOR
+Right. Sub-spatial compression mine. Dalek-shielded frequency. But fundamentally a frequency problem, and frequency is what I do.
+
+He activates the Sonic. The familiar electronic whirr.
+
+The mine PULSES — once, sharp, blue-white — directly in response.
+
+The Sonic makes a sound it shouldn't make. A high, discordant whine. The display flickers, drops to a fraction of its normal reading, and recovers. The Doctor pulls it back fast, frowning at it.
+
+THE DOCTOR (CONT'D)
+(Quieter)
+Why isn't that—
+
+He tries again, different frequency. The mine pulses back again — the same sharp counter-beat, answer for answer. Outside, the policemen's heads track toward the bus in unison, slow as gun turrets.
+
+THE DOCTOR (CONT'D)
+It's not— it's not letting me through.
+
+He doesn't have time to work out why. He accepts the failure and moves on, pocketing the Sonic without looking at the display. He never sees what it reads.
+
+ROSE
+Doctor.
+
+THE DOCTOR
+I know. New plan.
+
+He looks at the boys. At the TARDIS. At the floor of the bus.
+
+THE DOCTOR (CONT'D)
+Everyone in the box.
+
+JOHN
+What about the mine? If we just—
+
+THE DOCTOR
+IN. THE. BOX.
+
+John goes.
+
+
+/*-------------------------------------------------------------
+INT. TARDIS — CONTINUOUS
+[[ Part of Scene 1 — brief, urgent — not the big reveal ]]
+-------------------------------------------------------------*/
+
+INT. TARDIS — CONTINUOUS
+
+The boys tumble in. PAUL stops dead. His jaw drops.
+
+PAUL
+It's... it's...
+
+THE DOCTOR
+(Already at the console, not looking up)
+Bigger on the inside, yes, seen it, lived it, working on a T-shirt. Don't touch the coral.
+
+JOHN
+(Walking slowly around a coral pillar, irrepressible)
+It's a bit yellow. Like a very expensive lemon.
+
+GEORGE
+(Small voice)
+Does this thing have a bathroom?
+
+THE DOCTOR
+Second door on the left. Go later.
+
+He is at the console keyboard. Not a piano — organic, alien — but it has keys. He finds one. Tests it quietly. Listens to the note it produces.
+
+THE DOCTOR (CONT'D)
+If the mine responds to G-sharp frequency resonance...
+
+He looks up. A beat. Something in his face settles — the calm before an extremely large bang.
+
+THE DOCTOR (CONT'D)
+...let's give it G-sharp.
+
+He presses the key.
+
+The TARDIS hums the note outward — through the hull, into the street, under the bus.
+
+A beat of absolute silence.
+
+BOOM.
+
+The console room SHAKES. The coral pillars rattle. Every instrument panel flickers white. George grabs his guitar case like it's the only real thing left.
+
+The Doctor steadies himself on the console. Checks the screwdriver again — still not reading right. He pockets it, expression unreadable.
+
+THE DOCTOR (CONT'D)
+Right. That's done.
+
+He crosses to the door and opens it.
+
+
+/*-------------------------------------------------------------
+EXT. LIVERPOOL — CONTINUOUS
+[[ Scene 1 continues — the aftermath ]]
+-------------------------------------------------------------*/
+
+EXT. LIVERPOOL — CONTINUOUS
+
+The bus is on its side. Half the top deck is simply gone — blown clean into a side alley. Steam rises from the chassis. The streetlights flicker. The fog glows orange.
+
+The bus driver is nowhere to be seen. He left approximately thirty seconds after the TARDIS materialized. Nobody blames him.
+
+John Lennon steps out behind the Doctor. Surveys the wreckage. His hands go to his pockets.
+
+JOHN
+Have we been blitzed?
+
+THE DOCTOR
+(Scanning with the Sonic — still not reading right — he notes this privately)
+More or less. The mine's gone. Bus took the worst of it.
+
+PAUL
+(Emerging, staring at the wreck)
+My mam's going to think I've been in a fight.
+
+ROSE
+You were almost in a war.
+
+The three POLICEMEN stand in the road. Something is happening to them. The blue light in their eyes flickers — once — twice — and drains away entirely. Their heads right themselves. They blink. They look at each other like men trying to remember where they left a perfectly ordinary Tuesday.
+
+THE DOCTOR
+(Watching, something lighting in his face)
+There. The local Dalek field — it's collapsed. When the mine went, it took the relay with it.
+
+He watches the policemen try to remember who they are. He watches the boys watching the smoking remains of their bus.
+
+THE DOCTOR (CONT'D)
+(Quietly, to Rose)
+Get yourselves home. All three of you.
+
+He turns to the boys.
+
+THE DOCTOR (CONT'D)
+Don't mention the box. Don't mention the dustbins. Keep playing. Especially you—
+
+(To George.)
+
+—learn the G-sharp.
+
+JOHN
+(Already moving, hands in pockets)
+What box?
+
+Paul lingers. He looks at Rose — at her impossibly bright hair, at the way she looks at him like she already knows the punchline — and something in his face is seventeen years old and entirely aware it's standing at the edge of something enormous.
+
+PAUL
+(Quiet)
+Will we see you again?
+
+ROSE
+(Can barely hold it in)
+More than you'd think.
+
+Paul smiles. Follows John down the wet street. George pauses at the TARDIS door, guitar case under his arm.
+
+GEORGE
+(To the Doctor. Quietly. Not looking at him.)
+Ta.
+
+He walks away after them.
+
+A beat. The Doctor watches them go — three boys in the orange-lit fog, walking away from an exploded bus and an alien police box as if this was merely an unusual evening, which for Liverpool in 1958, it arguably is.
+
+ROSE
+So. That's it.
+
+THE DOCTOR
+(Not quite convinced)
+Mine's gone. Local relay severed. Boys are safe.
+
+He turns over the Sonic in his hand. The display still won't read correctly. He frowns at it.
+
+THE DOCTOR (CONT'D)
+And the Daleks don't give up.
+
+ROSE
+So what do we do?
+
+The Doctor looks at the street. The wrecked bus. The three policemen trying to locate Tuesday. He has no answer.
+
+THE DOCTOR
+Go home, I suppose. Have a think.
+
+He sounds unconvinced by his own words. He's still staring at the Sonic. Something's bothering him — not the percentage reading. Something else. Something about the calibration he can't quite name yet.
+
+He pockets it. Opens the TARDIS door.
+
+THE DOCTOR (CONT'D)
+(Almost to himself — the thought half-formed)
+Why would you build a mine that isn't meant to go off...
+
+He goes inside. Rose follows.
+
+EXT. LIVERPOOL — MOMENTS LATER
+
+The street. The wrecked bus. Three policemen slowly remembering their names.
+
+The TARDIS groans. Dematerializes. Leaves.
+
+Silence.
+
+The nearest streetlight flickers.
+
+One officer reaches up and touches his own temple. Slowly. His eyes flash BLUE.
+
+Then the others.
+
+They stand perfectly still in the road — three human antennae, oriented toward the rooftops.
+
+From the shadow of a chimney stack across the street: the slow, patient extension of an EYESTALK. A silhouette. Gunmetal and absolute certainty.
+
+It was never the mine they wanted.
+
+The mine was bait.
+
+SMASH CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 2 — THE VORTEX / IN TRANSIT
+INT. TARDIS — IN FLIGHT
+TARGET RUNTIME: 10:00 - 15:00
+[[ Doctor and Rose, alone. They think it's over. ]]
+-------------------------------------------------------------*/
+
+SUPER: "Two years later. Hamburg, West Germany — 1960."
+
+INT. TARDIS — IN FLIGHT
+
+The time vortex churns on the scanner. The console room is quiet — just the Doctor and Rose, the TARDIS doing the work.
+
+For the first time tonight: nothing on fire.
+
+The Doctor is at the console, the Sonic Screwdriver disassembled in front of him. Components in a line. He's almost smiling.
+
+ROSE
+(Leaning against the console)
+John Lennon. We just met John Lennon. Fifteen years before anyone else knew who he was.
+
+THE DOCTOR
+(Still examining a Sonic component)
+Seventeen. He was seventeen. You could tell because he was entirely certain he was right about everything.
+
+ROSE
+Some things don't change.
+
+THE DOCTOR
+Most things don't change. That's rather the point of people.
+
+He holds up the emitter crystal to the light — the one clouded by the Dalek frequency shield. Studies it.
+
+ROSE
+So that's it, then? Liverpool 1958. We stopped a mine, met the baby Beatles, sent them home.
+
+THE DOCTOR
+Lovely little adventure. Six out of ten. No one died, which always improves the review.
+
+He starts reassembling the Sonic — not urgently, just methodically. Almost absently.
+
+ROSE
+And the Dalek connection? The controlled police? Their eyes—
+
+THE DOCTOR
+Local field. Collapsed with the mine. The relay's gone. Whatever they were planning, we found their advance position early. Hit it before it could develop.
+
+He snaps a component back into place. Sounds satisfied.
+
+THE DOCTOR (CONT'D)
+We got lucky, Rose. That happens sometimes. Right place, right chord—
+
+The TARDIS LURCHES.
+
+Every instrument on the console screams simultaneously. The coral pillars flash red. The time rotor — normally a steady, reassuring pulse — STUTTERS. Stops. Stutters again.
+
+The Doctor is on his feet instantly. Sonic half-assembled in his hand.
+
+ROSE
+What's happening?
+
+THE DOCTOR
+(At the console, pulling up readings)
+We're being pulled. Something has a lock on the navigation systems—
+
+He stares at the scanner. His face goes very still.
+
+THE DOCTOR (CONT'D)
+That's not a malfunction.
+
+ROSE
+What is it?
+
+THE DOCTOR
+A signal. Strong enough to reach back through the vortex and redirect our course.
+
+He turns. Looks at the destination readout. A place name. A year.
+
+THE DOCTOR (CONT'D)
+(Quiet)
+Hamburg. 1960.
+
+ROSE
+The Daleks?
+
+THE DOCTOR
+The TARDIS. She goes where she's needed.
+
+A long beat. He looks at the scanner. Something is changing in his face — the easy expression of six-out-of-ten, the almost-smile, all of it draining away. Replaced by something older.
+
+THE DOCTOR (CONT'D)
+Liverpool wasn't their advance position.
+
+ROSE
+What do you mean?
+
+THE DOCTOR
+I mean—
+
+He turns over the crystal in his hand. He was going to fix that. He didn't. And now he's looking at it differently — the way you look at something when you realize you've been holding the wrong end.
+
+THE DOCTOR (CONT'D)
+The mine was calibrated to the Sonic's exact emission frequency. Not to the boys' music. Not to *explode.*
+
+ROSE
+Then what was it for?
+
+THE DOCTOR
+A mirror. The moment I aimed the Sonic at it, the mine fired a concentrated frequency spike back through the beam. Into the emitter crystal.
+
+He holds up the crystal to the vortex light. The damage is visible — a cloudiness in the core. But there's something else, too. A faint warmth. A glow that pulses irregularly. Not mechanical. Almost organic.
+
+THE DOCTOR (CONT'D)
+I damaged it myself. Trying to help.
+
+ROSE
+They built it specifically for you.
+
+THE DOCTOR
+They built it for this. Without a working Sonic I can't scan for Dalek tech, can't trace signals, can't disrupt the hardware. I walk into Hamburg half-blind.
+
+He tilts the crystal. The pulse in its core shifts — almost rhythmic. Almost like a heartbeat. Or a beat.
+
+THE DOCTOR (CONT'D)
+But it's not just damaged. The other sixty percent isn't missing. It's... different.
+
+ROSE
+Different how?
+
+THE DOCTOR
+The mine was already running when I aimed at it. Already drawing from the boys — passively, from the ambient creative resonance in the room. When it fired back through the Sonic, it wasn't only sending damage. It was also sending everything it had already harvested.
+
+A beat.
+
+ROSE
+It absorbed part of their talent.
+
+THE DOCTOR
+(Quietly)
+Just a trace. A fragment of whatever the mine had already pulled from them before I interrupted. The crystal's not broken — it's contaminated. Partially tuned to a frequency I can't name and don't know how to use.
+
+He stares at it for a long moment.
+
+THE DOCTOR (CONT'D)
+I have absolutely no idea what that means inside a city full of Dalek machinery.
+
+The TARDIS groans as it decelerates — the heavy, shuddering approach of a landing it doesn't entirely want to make. On the scanner: Hamburg docks, 1960. Fog. The Elbe. Cold cranes against a grey sky. A low, rhythmic blue pulse from inside a warehouse by the waterfront.
+
+The Doctor slides the crystal back in. Reassembles the Sonic. The display reads forty percent — but now he's not certain forty percent of what.
+
+THE DOCTOR (CONT'D)
+(Quiet. To the screwdriver, almost.)
+Forty percent will have to do.
+
+He pockets it. And pauses.
+
+Even through his jacket, the hand holding the Sonic is pulling — slightly, unmistakably — to the left. Toward the city.
+
+THE DOCTOR (CONT'D)
+(Looking down at his pocket)
+It's pointing somewhere.
+
+ROSE
+The boys?
+
+THE DOCTOR
+Wherever their frequency is strongest. Which at this hour in Hamburg is going to be somewhere with a low ceiling, bad acoustics, and extremely warm lager.
+
+He opens the door. Cold fog floods in. From somewhere in the city: music through brick walls. Distant. Alive.
+
+CUT TO:
+
+
+
+/*-------------------------------------------------------------
+SCENE 3 — THE DOCKLAND CHASE
+Hamburg, West Germany — 1960
+TARGET RUNTIME: 15:00 - 25:00
+-------------------------------------------------------------*/
+
+EXT. HAMBURG DOCKS — NIGHT
+
+The Doctor and Rose emerge. Just the two of them, stepping out into Hamburg fog.
+
+The Doctor pulls the Sonic. Aims it at the darkness ahead.
+
+Dalek readings: thin. Diffuse. Almost nothing he can use.
+
+But then — the crystal pulses. Once. Warm, directional, toward the city.
+
+He holds it for a moment, watching it. Then pockets it.
+
+THE DOCTOR
+(To Rose, low)
+Dalek signal's everywhere — I can't isolate it. But the other thing. The resonance from Liverpool.
+
+(A beat.)
+
+It's pointing toward the Reeperbahn.
+
+ROSE
+The boys.
+
+THE DOCTOR
+Come on.
+
+They move into the fog. Narrow dock streets. Coils of rope. Salt, grease, and something electrically wrong humming through the ground.
+
+Through the mist ahead: two figures emerge from a side alley — JOHN and PAUL, coats turned against the cold, coming from the direction of the clubs.
+
+John sees the Doctor. Stops. Looks at him for a long moment with the expression of a man who has decided to be entirely unsurprised by everything from now on.
+
+JOHN
+(Flat)
+You again.
+
+THE DOCTOR
+(Equally flat)
+Me again.
+
+Paul sees Rose. His face opens into a grin. He opens his mouth.
+
+ROSE
+(Quietly, before he can speak)
+Not here, Paul.
+
+Paul closes his mouth. Keeps the grin.
+
+They move off through the fog, the four of them, Paul falling into step beside Rose and studying her.
+
+PAUL
+You're not from around here, are you, Rose? Not from 1960, anyway.
+
+ROSE
+(Smirking)
+What gave it away?
+
+PAUL
+Your clothes are wrong for the cold. Your accent's almost right but not quite. And you keep watching everyone else instead of where you're going. (A beat.) And your hair. Nobody in Hamburg has hair that color.
+
+ROSE
+I'm from a bit further down the road, Paul. Trust me — it gets better. People start wearing even weirder clothes than you.
+
+Paul looks down at his black leather getup and grins.
+
+PAUL
+I'll take my chances.
+
+Suddenly a GERMAN POLICE MOTORCYCLE roars around the corner. The officer's eyes glow Dalek blue. He raises one finger — not a gun — and a beam of cold blue Order Energy narrows toward them.
+
+PAUL
+(Eyes wide)
+Right! Run then?
+
+ROSE
+Definitely run! But if we lose each other — John, Doc — there's a practice spot nearby, yeah? On a roof?
+
+PAUL
+The Top Ten! Everyone knows the roof at the Top Ten. If you can climb the drainpipe, you're in!
+
+THE DOCTOR
+Top Ten. Roof. Don't be late!
+
+They scramble. Rose spots an old VESPA parked against a bollard. She's on it in a second.
+
+ROSE (CONT'D)
+Hold on, Macca!
+
+PAUL
+(A beat — the name landing somewhere new)
+...Macca. I kinda like that.
+
+They ROAR through the foggy docks, chased by the controlled officer, dodging fish crates, drunken sailors, stacked pallets. It's chaotic and frantic and somehow very funny.
+
+Meanwhile, in the shadows:
+
+THE DOCTOR and JOHN press themselves behind a row of crates, watching the motorcyclist zoom past in pursuit of Rose and Paul.
+
+JOHN
+(Watching the bike go)
+Your friend's going to be all right, is she?
+
+THE DOCTOR
+Rose? She once talked a Sycorax warlord out of planetary invasion using nothing but a Union Jack and a very good poker face.
+
+He spots a service door into the dock warehouse complex.
+
+THE DOCTOR (CONT'D)
+Come on. This way.
+
+JOHN
+(Following)
+I feel I should point out that I haven't had any sleep.
+
+THE DOCTOR
+(Already moving)
+Noted.
+
+
+
+/*-------------------------------------------------------------
+SCENE 4A — THE ROOFTOP RESCUE
+Hamburg, West Germany — 1960
+-------------------------------------------------------------*/
+
+EXT. STREET OUTSIDE TOP TEN — NIGHT
+
+A rusted, black 1959 Standard Vanguard Estate screech-stops at the curb. RICHIE STARKEY (19) — rings on every finger, a sharp, nervous energy — leans across the passenger seat.
+
+PETE BEST (19) is fumbling with a drum bag.
+
+RICHIE
+Go on, Pete! They've been playing for three hours! If you don't get up there, John'll have your head on a stick!
+
+PETE
+(Scrambling out)
+Cheers, Richie! See you in the bar!
+
+RICHIE
+Better late than never, mate! Now move!
+
+Pete sprints for the fire escape at the side of the building. Richie watches him go, then settles back, lighting a cigarette.
+
+EXT. TOP TEN ROOFTOP — CONTINUOUS
+
+The Doctor and John are pinned behind a rusted water tank. TWO DALEKS glide slowly toward them, their eyestalks fixed. The gravel crunches under their weight.
+
+DALEK 1
+IDENTIFY! IDENTIFY! YOU ARE KNOWN AS THE DOCTOR!
+
+DALEK 2
+THE TIME LORD IS TRAPPED. EXTERMINATE!
+
+THE DOCTOR
+(Whispering to John)
+Any moment now would be good.
+
+JOHN
+(Whispering back)
+I'm busy praying to a god I don't believe in. Don't interrupt.
+
+The Daleks level their plungers. The blue energy begins to crackle.
+
+Suddenly: A CLATTER from the fire escape.
+
+PETE BEST hauls himself over the parapet. He's breathing hard, he's late, and he's not looking. He sees the "metal bins" between him and the door.
+
+PETE
+Out of the way, you lot! I'm behind as it is!
+
+He doesn't stop. He runs full tilt.
+
+The Daleks pivot.
+
+Pete tackles Dalek 1 with the full momentum of a man who doesn't want to get fired. He hits it shoulder-first.
+
+The Dalek rocks. It's on the very edge of the gravel parapet. It wobbles... and TUMBLES.
+
+EXT. STREET — CONTINUOUS
+
+Richie is just exhaling a cloud of smoke when a DALEK SLAMS into the roof of his Ford Popular.
+
+CRUNCH. The car's roof collapses. The windshield shatters. 
+
+Richie jumps out, cigarette still in his mouth, staring at the smoking, upside-down machine on his hood.
+
+RICHIE
+(A long beat)
+Well. That's a bit of a dampener on the night, isn't it?
+
+EXT. TOP TEN ROOFTOP — CONTINUOUS
+
+The Doctor and John jump up.
+
+THE DOCTOR
+Pete! RUN!
+
+Dalek 2 pivots. Its eyestalk is red with fury. It fires—
+
+A beam of **STATIC ARTRON ENERGY** hits the gravel at Pete's feet. He trips. The Dalek's plunger catches him by the throat, pinning him against the water tank.
+
+DALEK 2
+DEVIANT DRUMMER DETECTED. VIBRATIONAL FREQUENCY: STABLE. ADEQUATE FOR HARVEST.
+
+THE DOCTOR
+Let him go! Take me!
+
+DALEK 2
+YOU ARE CORRUPT. THIS ONE IS PURE. INITIATING SIPHON TRANSPORT.
+
+The **STATIC ARTRON FIELD** engulfs Pete. He looks at John — wide-eyed, terrified.
+
+PETE
+John! Help—!
+
+He vanishes in a flicker of **CHRONO-STATIC**.
+
+The Dalek pivots back toward the Doctor, but its power levels are flickering from the transport.
+
+THE DOCTOR
+(Voice like ice)
+You shouldn't have done that.
+
+(To John)
+
+THE DOCTOR (CONT'D)
+Quick! The street! Before it recovers!
+
+They scramble down the fire escape — a frantic, echoing clatter of boots on rusted iron.
+
+EXT. STREET OUTSIDE TOP TEN — CONTINUOUS
+
+Richie is still staring at the smoking Dalek on his hood.
+
+The Doctor and John hit the pavement. The Doctor lunges for the Dalek's casing. He doesn't even look at Richie. He's got his hands inside the machine's fractured power-core.
+
+THE DOCTOR
+(Grunting with effort)
+Come on... you stubborn... piece of... junk!
+
+SPARK. A heavy, glowing blue cylinder — the **HIGH-HARMONIC STORAGE CELL** — comes loose in his hands.
+
+RICHIE
+(Eyes wide)
+Here! That's my car! And that's... that's a very strange battery, mate.
+
+The Doctor finally looks at him. He studies the rings, the nose, the dazed expression.
+
+THE DOCTOR
+You're Richard Starkey. Or Richie. 
+
+RICHIE
+(Blinking)
+Do I know you?
+
+JOHN
+(Leaning over, squinting at Richie)
+He's with Rory Storm. You're the one with the drums, aren't you?
+
+RICHIE
+(Nodding)
+The Hurricanes. We're on at the Indra. 
+
+THE DOCTOR
+(Checking the power cell)
+Not tonight, you're not. Richie — listen to me. Your friend Pete was just taken by those things. 
+
+RICHIE
+Taken? Where?
+
+THE DOCTOR
+The Kaiserkeller. I need you to meet us there. Directly. Do not stop. Do not pass Go. Do not wait for a tow truck!
+
+RICHIE
+But my car—
+
+THE DOCTOR
+Your car is now a historical monument! Move!
+
+The Doctor grabs John's arm. They vanish into the fog toward the backstage alleys.
+
+Richie looks at his car. Looks at the empty space where the "battery" was. He picks up his tire iron.
+
+RICHIE
+Kaiserkeller. Right. I'm always on time.
+
+(He looks at the fallen Dalek.)
+
+RICHIE (CONT'D)
+And you're staying right there, you big metal bin.
+
+He sets off at a determined trot.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 4B — THE REEPERBAHN BACKSTAGE
+Hamburg, West Germany — 1960
+TARGET RUNTIME: 27:30 - 33:00
+PRESTIGE SCENE — TWO-HANDER
+[[ DIRECTOR'S NOTE: Shoot this like a stage play. Two people. One neon sign. Long takes. Hands moving. Stillness. ]]
+-------------------------------------------------------------*/
+
+EXT. REEPERBAHN BACKSTAGE — MINUTES LATER
+
+Behind one of the Reeperbahn clubs. A damp alcove. The neon sign above flickers — red, then dark, then red again. The Doctor crouches against the brick wall, the DALEK POWER CELL in pieces in front of him, rewiring it with practiced hands.
+
+John Lennon leans against the opposite wall, watching. He lights a cigarette. He is, remarkably, not afraid.
+
+JOHN
+(After a beat)
+All this "saving the universe" business. It's a bit theatrical, isn't it? You, the light, the big metal dustbins. Like a bloody passion play.
+
+THE DOCTOR
+(Without looking up)
+It's not theater, John. It's entropy. And right now, the entropy is winning.
+
+JOHN
+I've always liked the imagery, though. The Cross. The sacrifice. It's a bit like us, isn't it? Playing for eight hours a night in a basement for a crate of beer and some pills. We're being crucified for the music. It's a grand metaphor.
+
+THE DOCTOR
+(Stops working.)
+(Voice drops an octave.)
+It wasn't a metaphor.
+
+JOHN
+(Laughs)
+Oh, come off it, Doc. You're not going to tell me you believe the Sunday school version? It's just a story. Good for the posters, good for the lyrics, but it's just wood and nails and a bit of ancient PR.
+
+THE DOCTOR
+(Turns to face him. His eyes are old and very heavy.)
+I was there, John. April. Judea. The heat was... oppressive. The air tasted like copper and dust. There was no "imagery." There was just a man, some wood, and a lot of people who didn't realize they were making a mistake until it was too late.
+
+A very long beat.
+
+JOHN
+(The smirk is gone.)
+You... you're serious? You saw it?
+
+THE DOCTOR
+I saw the tragedy of it. Not the divinity, not the myth — just the man. Humans are obsessed with turning the horrible things they do into "amazing imagery" so they can live with themselves. You call it art. I call it a coping mechanism.
+
+JOHN
+(Quietly. Looking at his guitar case.)
+I suppose it's easier to write a song about a cross than it is to stand under one.
+
+A long pause. The neon flickers.
+
+THE DOCTOR
+(Softens. Goes back to work.)
+Exactly. Now — help me with this wire.
+
+John moves over. Crouches. Holds the wire.
+
+THE DOCTOR (CONT'D)
+If we don't stop these Daleks, there won't be any "imagery" left. Just silence.
+
+A beat.
+
+THE DOCTOR (CONT'D)
+And frankly... the universe is much too loud and beautiful for silence.
+
+John doesn't answer. He holds the wire. The neon sign flickers and holds.
+
+/*-------------------------------------------------------------
+SCENE 4C — THE RESONANCE PULL
+Hamburg Streets — NIGHT
+-------------------------------------------------------------*/
+
+EXT. HAMBURG STREETS — NIGHT
+
+ROSE and PAUL ROAR through the fog on the Vespa. Paul is driving now, squinting against the cold mist.
+
+Suddenly, the guitar case strapped to the back of the bike starts to VIBRATE. A low, golden hum.
+
+PAUL
+(Over his shoulder)
+The guitar! It's making a noise!
+
+ROSE
+(Grabbing the case)
+It's not just a noise, Paul. It's a signal! It's tracking the Doctor!
+
+Inside the case, the strings are GLOWING. A dull, pulsing gold that matches the rhythm of the Doctor's Sonic.
+
+ROSE (CONT'D)
+Turn left! Follow the hum!
+
+PAUL
+(Grinning, leaning into the turn)
+I've always wanted a guitar with a compass!
+
+He swerves hard, the Vespa's headlight cutting through the fog toward the docks.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 4.5 — THE INFILTRATION ★ NEW SCENE
+Hamburg Docks Warehouse — 1960
+TARGET RUNTIME: 33:00 - 38:00
+-------------------------------------------------------------*/
+
+EXT. HAMBURG DOCKS WAREHOUSE — NIGHT
+
+A massive converted shipping warehouse. Cold concrete. A perimeter of blue-eyed HUMAN GUARDS moves in slow, clock-steady circuits around the building.
+
+The Doctor and John observe from darkness. The Doctor holds the rewired power cell.
+
+THE DOCTOR
+(Whispered)
+The cell will disrupt the security field for exactly forty seconds. I go through the loading bay door. You—
+
+JOHN
+I distract the guard.
+
+THE DOCTOR
+Absolutely not. You—
+
+JOHN
+I distract the guard.
+
+The Doctor looks at him. Looks at the guard. Calculates.
+
+THE DOCTOR
+(Pained)
+You distract the guard.
+
+John straightens his collar. Strolls out of the shadows. Taps the guard on the shoulder.
+
+JOHN
+'Scuse me, mate. You seen a very, very large blue box? About yea big. Makes a noise like a foghorn having a nightmare?
+
+The guard turns. John has his complete attention.
+
+The Doctor sprints. Power cell active. He hits the loading bay door, slips through, and—
+
+INT. WAREHOUSE — CONTINUOUS
+
+He stops.
+
+The scale of it stops him.
+
+Forty-foot glass canisters line the walls, floor to ceiling, pulsing with **DISTILLED CREATIVE ARTRON ENERGY**. Row after row after row. The hum is immense in here. Physical.
+
+Every canister has a label.
+
+THE DOCTOR
+(Barely audible)
+Good Lord.
+
+He reads: "RORY STORM AND THE HURRICANES." "THE SENIORS." "CASS AND THE CASSANOVAS." "DERRY AND THE SENIORS."
+
+Every band that has ever played Hamburg. Stored. Quantified. Still.
+
+John slips in behind him, breathing fast. He looks up at the canisters.
+
+JOHN
+(Hushed)
+They're all in there?
+
+THE DOCTOR
+Their rhythm. Their energy. Every note of deviation they ever played — harvested and filed.
+
+JOHN
+They're turning us into canned soup.
+
+THE DOCTOR
+(Scanning with the Sonic)
+The main siphon isn't here. This is the depot — the storage facility. The siphon is still active. It's at the Kaiserkeller.
+
+His expression changes.
+
+THE DOCTOR (CONT'D)
+(Running)
+Pete's still in there.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 4.6 — CATCHING THE BEAT
+Hamburg Docks — CONTINUOUS
+-------------------------------------------------------------*/
+
+EXT. WAREHOUSE LOADING BAY — CONTINUOUS
+
+RICHIE STARKEY arrives at the warehouse, still clutching his tire iron. He's breathless. He sees the loading bay door sliding shut.
+
+RICHIE
+(To himself)
+Oh, you're kidding me. 
+
+He kicks the door. It doesn't budge. He looks at the perimeter of blue-eyed guards.
+
+RICHIE (CONT'D)
+Right. Side door it is, then.
+
+He sets off around the alley.
+
+
+/*-------------------------------------------------------------
+SCENE 5 — THE DISCORD DEPOT
+Hamburg Docks Warehouse — 1960
+TARGET RUNTIME: 38:00 - 43:00
+-------------------------------------------------------------*/
+
+INT. WAREHOUSE — CONTINUOUS
+
+Rose and Paul arrive through a side breach, finding the Doctor and John already at the central control panel.
+
+ROSE
+(Taking in the canisters)
+Doctor — that one's labeled "The Seniors." And that one...
+
+She squints.
+
+ROSE (CONT'D)
+"Rory Storm and the Hurricanes."
+
+PAUL
+(Looking at the sheer scale of the machinery)
+It's a factory. They're turning us into **Static Artron fuel**.
+
+JOHN
+That's what I said.
+
+On a gantry above them: the DALEK MAESTRO materializes — a Dalek draped in a long coat, fedora now revealed as a Dalek casing extension, its eyestalk swiveling down at them.
+
+DALEK MAESTRO
+INTRUDERS DETECTED. THE CHRONO-BATTERIES ARE UNSTABLE. EXTERMINATE THE DEVIANTS.
+
+Two BLUE-EYED GUARDS level their batons.
+
+PAUL
+(Stepping forward, his best smile operational)
+Now, steady on, lads! Surely we can work this out? I've got this idea for a song... it's about a thinking of you, and... well, it's very harmonic! Very peaceful!
+
+THE DOCTOR
+Paul, don't! (To John)
+Lennon! The control panel! If we re-tune the harmonics, we can feed the stolen rhythm back into the city!
+
+John lunges for the panel. He and the Doctor work simultaneously — frantic, coordinated.
+
+JOHN
+(Twisting a dial)
+I'm turning it up to eleven, Doc!
+
+THE DOCTOR
+ALLONS-Y!
+
+A CRACK. The canisters SHATTER. A **RESONANCE STORM** of golden musical notation — notes, rests, dynamic marks, living and glowing — swirls through the warehouse like a hurricane. The Dalek Maestro SCREAMS in digital agony.
+
+DALEK MAESTRO
+STATIC ORDER COMPROMISED—! INITIATING SECONDARY—
+
+The golden storm hits it. The Maestro's coat shreds. Its fedora flies off, revealing the metallic dome beneath. It retreats, shrieking.
+
+DALEK MAESTRO (CONT'D)
+ACCELERATE THE SIPHON! ACCELERATE THE SIPHON!
+
+The holographic link flickers. The Maestro is gone.
+
+THE DOCTOR
+(Looking at the wreckage of canisters — the golden notes settling like snow)
+It's alive. It accelerated the secondary siphon before we could stop it.
+
+He's already running.
+
+THE DOCTOR (CONT'D)
+The Kaiserkeller. Now.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 6 — THE KAISERKELLER / THE SYNC-SIPHON
+Hamburg — 1960
+TARGET RUNTIME: 43:00 - 50:00
+-------------------------------------------------------------*/
+
+INT. THE KAISERKELLER — NIGHT
+
+A low-ceilinged basement club. Red velvet, cigarette smoke, a cramped stage. It should be alive with music and noise and humanity.
+
+It is absolutely silent.
+
+The patrons stand perfectly still. Full pints at their lips, mid-gesture, mid-sentence — frozen. Their eyes glow the flat, regulated blue of Dalek order.
+
+On stage: PETE BEST behind his drum kit. He is caught in a column of **SIPHONING ARTRON LIGHT**. 
+
+His movements are horrific to watch — mechanical and jerky, like a puppet on steel wires. His eyes are rolled back, white and glazed. With every hit — SNARE, HI-HAT, KICK — a visible ripple of translucent energy — the **CREATIVE SPARK** — is RIPPED from his chest and pulled into the rafters. 
+
+The rhythm is a perfect, rigid 4/4 click. No swing. No soul. Just the data.
+
+Pete's face is gray, sweat freezing on his brow. He is being hollowed out.
+
+ROSE
+(Entering, stops dead)
+Pete—
+
+PAUL
+(His hand goes to his face)
+Oh no! Poor Pete!
+(Voice going deeply theatrical)
+Oh, that's just the WORST! It's simply awful! Poor, poor Pete!
+
+ROSE
+(Deadpan)
+You're taking this very well, Paul.
+
+PAUL
+(Normalizing instantly)
+Well, he was always a bit slow on the uptake. But look at the kit — it's all glowing.
+
+THE DOCTOR
+They've drained him. Systematically. Pete plays to a metronome — steady, precise, reliable. The siphon was *designed* for that. Every hit feeds it.
+
+(He looks at John, Paul, and George)
+
+THE DOCTOR (CONT'D)
+But you lot... you're not meant to be reliable. You're meant to be a riot! Get on stage! Play! Drag the rhythm out of the machine!
+
+JOHN
+(Grabbing his guitar)
+You heard the man! "One After 909"! Let's go!
+
+They scramble onto the stage. John and George plug in. Paul grabs his Hoffner. They start to play — a raw, desperate blues shuffle.
+
+On stage, Pete's jerky movements begin to smooth out. The blue light around him flickers, turning a sickly violet.
+
+THE DOCTOR
+(Conducting with the Sonic)
+It's working! **Chaos over Order**! The music is winning! Keep it up!
+
+DALEK MAESTRO
+(Holographic appearance, shrieking)
+DEVIATION DETECTED! OVERRIDE! HARVEST THE SOURCE!
+
+A surge of **STATIC ARTRON ENERGY** hits the stage.
+
+PETE
+(Screaming)
+JOHN—!
+
+The light becomes blinding. With a sound like a thunderclap, Pete is SHOT UPWARD — pulled physically into the rafters by the siphon cable.
+
+One of his sticks clatters onto the empty drum stool.
+
+The music stops. Dead silence.
+
+PAUL
+(Staring at the ceiling)
+Pete!
+
+JOHN
+(Dropping his guitar, voice trembling)
+They've taken him. They've really taken him.
+
+Suddenly: The doors at the back of the club BURST OPEN.
+
+RICHIE STARKEY (19) stands there, chest heaving, holding a tire iron like a club. He's covered in glass from his windshield.
+
+RICHIE
+(Taking in the room)
+Alright, what's going on? Where's Pete? And why is everyone standing like they've seen a ghost?
+
+The Doctor turns. His eyes find Richie. He sees the rings. He sees the tire iron. He remembers the car crash.
+
+THE DOCTOR
+You. From the car! You're a drummer, aren't you?
+
+RICHIE
+(Wiping grease from his face)
+Rory Storm's best, mate. Why?
+
+THE DOCTOR
+(Pointing to the empty stool)
+Because the universe needs a heartbeat, and right now, that chair is empty. Get on it!
+
+Richie looks at the empty stool. He looks at John, Paul, and George. 
+
+RICHIE
+I've got no kit, mate.
+
+THE DOCTOR
+(Tossing him Pete's fallen stick)
+Use his! The machine's already tuned to it. But you have to play like you're trying to break the floorboards!
+
+Richie walks slowly onto the stage. He picks up the second stick. He sits. 
+
+
+
+RICHIE
+That's how I always play, mate. (He looks at John.) You the one who'd have my head on a stick?
+
+JOHN
+(A faint, grim smile)
+If you're rubbish, yeah.
+
+RICHIE
+(Rolls his rings)
+Right then. "Some Other Guy"?
+
+JOHN
+(Grinning)
+"Some Other Guy."
+
+Richie raises the sticks.
+
+CRACK.
+
+A SNARE HIT that is a PHYSICAL OBJECT.
+
+/*-------------------------------------------------------------
+SCENE 7 — THE STARR IS BORN / THE CLIMAX
+TARGET RUNTIME: 50:00 - 57:00
+-------------------------------------------------------------*/
+
+INT. THE KAISERKELLER — CONTINUOUS
+
+A **RESONANCE SHOCKWAVE** — warm and gold — rolls outward from the kit in a circle. 
+
+The **SIPHONING ARTRON FIELD** in the rafters SCREECHES.
+
+DALEK MAESTRO
+(A sing-song, violet-eyed monotone)
+THE HARMONY IS RESOLVED. THE SYMPHONY... IS STILL.
+
+THE DOCTOR
+(Spreading his arms, conducting with the Sonic)
+NEVER! Boys — PLAY!
+
+There is a moment of feedback — a screech of pure potential — and then the music STARTS. Raw. Distorted. Electric. Alive. 
+
+Richie's drumming is a thunderous anchor. Every kick sends a GOLDEN SHOCKWAVE through the room.
+
+The frozen patrons UNLOCK. Their blue eyes flicker. Their mannequin-stiff bodies jerk — once, twice — and then they MOVE. 
+
+They DANCE.
+
+The siphon cable in the rafters STRAINS, SPARKS, TEARS FREE.
+
+The Dalek Maestro CONVULSES.
+
+DALEK MAESTRO (CONT'D)
+ORDER IS DESTROYED! THE YOUTH... THEY ARE... REBELLING!
+
+THE DOCTOR
+(Grinning, enormous, ecstatic)
+That's the point, Maestro!
+
+DALEK MAESTRO
+RHYTHM IS ORDER! ALIGN THE CONSTANT! SHATTER THE INDIVIDUAL CLOCK!
+
+A wave of sonic distortion pulses from the Maestro’s dome.
+
+Every clock in the Kaiserkeller — the wall clock behind the bar, the wristwatches on the patrons, even the distant ticking of the TARDIS from the alleyway — SHATTERS. 
+
+A cacophony of a billion ticking clocks, all running at different, chaotic speeds, floods the room. It’s a temporal auditory nightmare designed to drown out the drums.
+
+THE DOCTOR
+(Shouting over the noise)
+They’re trying to scramble your internal clock, Richie! Don’t let them in!
+
+Richie doesn’t flinch. He’s eyes-shut, sweat-drenched, a man possessed.
+
+RICHIE
+(Shouting back)
+I don’t know what time it is, Doc! I only know the beat!
+
+THE DOCTOR
+(Laughing, triumphant)
+They say you have a pulse like a machine, Richie! A human metronome! Don't let a few broken clocks prove them wrong!
+
+He spins to the boys.
+
+THE DOCTOR (CONT'D)
+And Richie? Thank you.
+
+PAUL
+(Shouting over the music)
+Actually my friends call me, Ringo.Ringo Starr.
+
+GEORGE
+(To himself, hitting a chord)
+Bit flashy for Liverpool, isn't it?
+
+RICHIE
+(Grinning across the kit)
+I do hope so.
+
+The Dalek Maestro EXPLODES in a shower of glitter, static, and vinyl records.
+
+With a final, gargantuan SNAP of blue electricity, the siphon field collapses completely.
+
+PETE BEST falls from the rafters. The Doctor lunges, catching him before he hits the floor, but Pete is dead weight. Dazed. His eyes are clear again, but there's a hollowness there. A silence.
+
+The music continues — Ringo is still playing, driving the crowd into a frenzy of reclaimed rhythm.
+
+The Doctor helps Pete to a nearby table — the same table Ringo just vacated.
+
+PETE
+(Whispering, confused)
+The... the boxes. They were... too loud.
+
+PAUL
+(Looking over from the stage, his hand going to his face)
+Oh, no! Poor Pete!
+
+(Voice going deeply theatrical)
+
+Oh, that's just the WORST! It's simply awful! Poor, poor Pete!
+
+ROSE
+(Deadpan, shouting over the music)
+You're taking this very well, Paul.
+
+PAUL
+(Normalizing instantly)
+Well, he's alive, isn't he? And look at the new guy — he's got a proper swing, hasn't he?
+
+He turns back to the music, grinning.
+
+The Doctor looks at Pete, then at the band. He knows what's happened. The synchronicity is gone. Pete is safe, but he's no longer in the loop.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 8 — ACROSS THE UNIVERSE
+INT. TARDIS — LATER
+TARGET RUNTIME: 57:00 - 59:00
+-------------------------------------------------------------*/
+
+INT. TARDIS — LATER
+
+Quiet. The others are elsewhere in the TARDIS. The Doctor leads John to the scanner screen. John follows, hands in pockets, exactly as he followed the Doctor onto the bus: curious, guarded, pretending not to care.
+
+The Doctor activates the scanner.
+
+On the screen: A MONTAGE.
+
+The 60s unfold — photographs turning to film. The 70s. Stadiums. A generation of teenagers who found something to hold onto. Peace marches with handmade signs. Footage of space launches. And then, spinning through absolute darkness:
+
+A GOLDEN RECORD. Voyager. Out past the edge of the solar system. Carrying music. Carrying humanity. Into the unknown.
+
+JOHN
+(A whisper)
+They're still singing it?
+
+THE DOCTOR
+They never stopped.
+
+CUT TO:
+
+
+/*-------------------------------------------------------------
+SCENE 9 — THE HAMBURG HIGH NOTE
+Hamburg, Germany — Late 1960 ★ THE CODA
+TARGET RUNTIME: 55:00 - 58:00
+-------------------------------------------------------------*/
+
+INT. KAISERKELLER — NIGHT
+
+The air is thick with smoke, cheap beer, and raw, electric energy. 
+
+ON STAGE:
+
+JOHN (20), PAUL (18), and GEORGE (17) are a blur of black leather and sweat. They look like gods—or at least, like the boys who will soon become them. 
+
+And at the back, anchoring them with a thunderous, perfect beat, is RICHIE STARKEY (20). Ringo.
+
+They’re playing "Long Tall Sally" or something equally blistering. It’s loud. It’s fast. It’s the sound of the universe resetting itself.
+
+BETWEEN THE STROBE-FLASHES OF THE LIGHTS:
+
+A faint, golden ripple flickers around the instruments. The **Sync-Stutter** residue. It doesn’t slow them down—it makes them feel *infinite*.
+
+IN THE CROWD:
+
+Drunk sailors, art students, and leather-clad rockers are losing their minds. Among them, PETE BEST (19) stands at the bar, a glass in his hand. He’s not playing, but he’s alive. He watches the stage, a small, sad, but peaceful smile on his face, rare metal from the Dalek in his pocket. He knows he saved them.
+
+SIDE-STAGE:
+
+THE DOCTOR and ROSE watch from the shadows. The Doctor’s face is illuminated by the golden flicker of the Stutter. 
+
+ROSE
+(Shouting over the music)
+They’re brilliant!
+
+THE DOCTOR
+(Grinning, but his eyes are dark)
+They’re the Beat, Rose! The fixed frequency!
+
+ROSE
+Look at the light... the Stutter. Is it always going to be there?
+
+THE DOCTOR
+(Nodding)
+Always. A tiny bit of discord. The price of saving the world. It’ll make them the best thing that ever happened to this planet... and it’ll be the very thing that pulls them apart. 
+
+ROSE
+Why can’t they just have it all? The music and the forever?
+
+THE DOCTOR
+(Softly, barely audible over the roar)
+Because forever doesn't belong to legends, Rose. It belongs to the ones they leave behind. 
+
+He pulls the TARDIS key from his pocket. It GLOWS in sympathy with the music.
+
+THE DOCTOR (CONT'D)
+Allons-y, Beatles. Change the world. I’ve got a date with a sentient nebula in the 51st Century!
+
+He winks at Rose. They step into the shadows.
+
+CUT TO:
+
+INT. TARDIS — CONTINUOUS
+
+The heavy, metallic DOORS SLAM shut, cutting off the roar of the Kaiserkeller. 
+
+Silence—save for the deep, rhythmic thrum of the TARDIS heart. 
+
+The Doctor bounds up the ramp to the console, flipping switches and pulling levers with chaotic joy. ROSE leans against the railing, still catching her breath. 
+
+ROSE
+You think they’ll remember? Any of it?
+
+THE DOCTOR
+(Adjusting a dial)
+The Daleks? The Maestro? The rooftop? No. To them, it’ll just be a weird, sweaty dream they had once in Hamburg. A ghost in the amplifier. 
+
+(He stops. Looks at her.)
+
+THE DOCTOR (CONT'D)
+But the music... that’s the part they keep. That’s the part that stays. 
+
+He slams a final lever. The central column begins to RISE and FALL. The VWOORP-VWOORP sound fills the console room—slow, steady, and perfectly in sync with the beat we just left.
+
+ROSE
+(Smiling)
+Where to next, then?
+
+THE DOCTOR
+(Grinning like a madman)
+Anywhere! Everywhere! As long as it has a good rhythm!
+
+The TARDIS tilts. Rose laughs, grabbing the console. 
+
+
+THE END
+
+
+
+/*-------------------------------------------------------------
+APPENDIX: NOTES FOR DRAFT 02
+-------------------------------------------------------------*/
+
+/*
+[[ TO DO — DRAFT 02 ]]
+- Expand Pete Best's frozen state — add one close-up beat before Paul's reaction
+- Add transition between Scene 4 (Reeperbahn) and 4.5 (Infiltration)
+- Review John's voice in Scene 2 — should be drier
+- Consider adding one more George line in Scene 7 (George barely speaks in the climax)
+- Ringo's naming moment lands — consider a brief George/Paul reaction beat
+- Music track for Scene 7: confirm rights situation or draft original song
+- Cold Open timing: may need to extend to 2:00 if network requires traditional cold open
+*/

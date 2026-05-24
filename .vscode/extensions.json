@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "streetsidesoftware.code-spell-checker",
+    "yzhang.markdown-all-in-one",
+    "shd101wyy.markdown-preview-enhanced",
+    "idleberg.fountain-code",
+    "ms-vscode.wordcount",
+    "alefragnani.bookmarks",
+    "gruntfuss.markdownlint"
+  ]
+}
